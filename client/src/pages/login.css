@@ -1,0 +1,83 @@
+.login-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(to right,rgba(0,0,0,0.5)50%,rgba(0,0,0,0.5)50%),url("./d.jpg") no-repeat center center/cover;
+
+  }
+  
+  .login-container {
+   /* background: rgba(0, 0, 0, 0.4);*/
+     background: transparent;
+    border:1px solid #ffff;
+    border-radius: 10px;
+    box-shadow: 1px 1px 1px 3px rgba(255,255,255,0.4);
+    display: flex;
+    padding: 30px;
+    border-radius: 10px;
+   /* box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); */
+   box-shadow: 0 3px 5px #2dcef2,
+   0 5px 10px #2dcef2,
+   0 5px 30px #2dcef2;
+    width: 350px;
+  }
+  
+  .login-form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-family: serif;
+    color:#ffff;
+  }
+  
+ /* .btn-primary {
+    width: 100%;
+    background-color: #007bff;
+    border: none;
+
+  }
+  
+  .btn-primary:hover {
+    background-color: #0056b3;
+  }
+  */
+  button{
+          width:150%;
+          height:40px;
+          border:2px solid #fff;
+          border-radius: 40px;
+          color:#fff;
+          background: #f30101;
+          font-weight: 600;
+          font-size: 1em;
+          cursor: pointer;
+          outline: none;
+          border: none;
+          text-transform: uppercase;
+          font-family: serif;
+          
+           align-items: center;
+          
+  }
+  button:hover{
+    background-color: rgb(20, 222, 97);
+    color: #fff;
+  }
+  .register-left {
+    flex: 1;
+    color: white;
+    text-align: left;
+    padding: 50px;
+    font-family: 'Georgia', serif;
+  }
+  
+  .register-left h1 {
+    font-size: 2.5em;
+    font-weight: bold;
+  }
+  
+  .register-left p {
+    font-size: 1.2em;
+  }
+  
+  

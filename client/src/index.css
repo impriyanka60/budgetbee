@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* Base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light dark;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  @apply bg-gray-50 text-gray-900 transition-colors duration-200;
+}
+
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+.content {
+  min-height: calc(100vh - 64px - 64px); /* Adjusted for new header and footer */
+}
+
+/* Legacy styles for compatibility */
+.register-page {
+  @apply flex items-center justify-center h-screen bg-gray-50 dark:bg-gray-900;
+}
+
+/* Icon styles */
+i {
+  @apply text-lg cursor-pointer;
+}
+
+.active-icon {
+  @apply text-primary-600 dark:text-primary-400;
+}
+
+.inactive-icon {
+  @apply text-gray-400 dark:text-gray-500;
+}
+
+/* Custom styles for the new design */
+.dashboard-card {
+  @apply bg-white dark:bg-gray-800 rounded-lg shadow-card p-5 transition-all duration-300 hover:shadow-card-hover dark:text-white;
+}
+
+.btn-primary {
+  @apply bg-primary-600 hover:bg-primary-700 dark:bg-primary-700 dark:hover:bg-primary-800 text-white font-medium py-2 px-4 rounded-md transition duration-200;
+}
+
+.btn-secondary {
+  @apply bg-white dark:bg-gray-700 hover:bg-gray-50 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-100 border border-gray-300 dark:border-gray-600 font-medium py-2 px-4 rounded-md transition duration-200;
+}
+
+/* Dark mode specific styles */
+.dark .ant-picker,
+.dark .ant-select-selector,
+.dark .ant-input,
+.dark .ant-input-number,
+.dark .ant-select-dropdown {
+  @apply bg-gray-800 border-gray-700 text-gray-100;
+}
+
+.dark .ant-table {
+  @apply bg-gray-800 text-gray-100;
+}
+
+.dark .ant-table-thead > tr > th {
+  @apply bg-gray-900 text-gray-300 border-gray-700;
+}
+
+.dark .ant-table-tbody > tr > td {
+  @apply border-gray-700;
+}
+
+.dark .ant-table-tbody > tr:hover > td {
+  @apply bg-gray-700;
+}
+
+/* Custom scrollbar for dark mode */
+.dark ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.dark ::-webkit-scrollbar-track {
+  @apply bg-gray-800;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  @apply bg-gray-600 rounded-full;
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  @apply bg-gray-500;
+}
+
+/* Animated elements */
+.animate-fade-in {
+  @apply transition-opacity duration-300;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}

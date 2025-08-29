@@ -1,0 +1,217 @@
+/* Dark Mode Theme Settings */
+.dark {
+  color-scheme: dark;
+}
+
+.dark body {
+  background-color: #121212;
+  color: #e5e5e5;
+}
+
+/* Basic elements */
+.dark .bg-white {
+  background-color: #1e1e1e !important;
+  color: #e5e5e5;
+}
+
+.dark .text-gray-800 {
+  color: #e5e5e5 !important;
+}
+
+.dark .text-gray-700 {
+  color: #d1d1d1 !important;
+}
+
+.dark .text-gray-600 {
+  color: #b0b0b0 !important;
+}
+
+.dark .text-gray-500 {
+  color: #9e9e9e !important;
+}
+
+.dark .border-gray-200 {
+  border-color: #333333 !important;
+}
+
+.dark .border-gray-300 {
+  border-color: #444444 !important;
+}
+
+.dark .shadow-md,
+.dark .shadow-lg,
+.dark .shadow-sm,
+.dark .shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Cards */
+.dark .dashboard-card {
+  background-color: #1e1e1e;
+  color: #e5e5e5;
+}
+
+/* Dashboard summary cards */
+.dark .bg-blue-50 {
+  background-color: rgba(30, 66, 159, 0.2) !important;
+}
+
+.dark .bg-green-50 {
+  background-color: rgba(4, 120, 87, 0.2) !important;
+}
+
+.dark .bg-red-50 {
+  background-color: rgba(220, 38, 38, 0.2) !important;
+}
+
+/* Tables */
+.dark .bg-gray-50 {
+  background-color: #1e1e1e !important;
+}
+
+.dark table th {
+  background-color: #252525 !important;
+  color: #e5e5e5 !important;
+}
+
+.dark table td {
+  border-color: #333333 !important;
+}
+
+.dark table tr:hover td {
+  background-color: #252525 !important;
+}
+
+/* Form elements */
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #252525 !important;
+  border-color: #444444 !important;
+  color: #e5e5e5 !important;
+}
+
+.dark input::placeholder,
+.dark textarea::placeholder {
+  color: #9e9e9e !important;
+}
+
+.dark input:focus,
+.dark select:focus,
+.dark textarea:focus {
+  border-color: #3b82f6 !important;
+}
+
+/* Button styles */
+.dark .bg-primary-500 {
+  background-color: #2563eb !important;
+}
+
+.dark .bg-primary-600 {
+  background-color: #1d4ed8 !important;
+}
+
+.dark .hover\:bg-primary-600:hover {
+  background-color: #1d4ed8 !important;
+}
+
+.dark .hover\:bg-primary-700:hover {
+  background-color: #1e40af !important;
+}
+
+.dark .hover\:bg-gray-100:hover {
+  background-color: #252525 !important;
+}
+
+/* AntD specific overrides */
+.dark .ant-picker,
+.dark .ant-select-selector,
+.dark .ant-input,
+.dark .ant-input-number {
+  background-color: #252525 !important;
+  border-color: #444444 !important;
+  color: #e5e5e5 !important;
+}
+
+.dark .ant-picker-panel {
+  background-color: #1e1e1e !important;
+}
+
+.dark .ant-picker-header {
+  color: #e5e5e5 !important;
+  border-color: #444444 !important;
+}
+
+.dark .ant-picker-header button {
+  color: #e5e5e5 !important;
+}
+
+.dark .ant-picker-content th,
+.dark .ant-picker-content td {
+  color: #e5e5e5 !important;
+}
+
+.dark .ant-picker-cell:hover:not(.ant-picker-cell-selected):not(.ant-picker-cell-range-start):not(.ant-picker-cell-range-end):not(.ant-picker-cell-range-hover-start):not(.ant-picker-cell-range-hover-end) .ant-picker-cell-inner {
+  background-color: #252525 !important;
+}
+
+.dark .ant-select-dropdown {
+  background-color: #1e1e1e !important;
+  border-color: #444444 !important;
+}
+
+.dark .ant-select-item {
+  color: #e5e5e5 !important;
+}
+
+.dark .ant-select-item-option-active:not(.ant-select-item-option-disabled) {
+  background-color: #252525 !important;
+}
+
+.dark .ant-modal-content,
+.dark .ant-modal-header {
+  background-color: #1e1e1e !important;
+  border-color: #444444 !important;
+}
+
+.dark .ant-modal-title,
+.dark .ant-modal-close {
+  color: #e5e5e5 !important;
+}
+
+/* Charts */
+.dark .recharts-surface {
+  background-color: #1e1e1e !important;
+}
+
+.dark .recharts-cartesian-grid-horizontal line,
+.dark .recharts-cartesian-grid-vertical line {
+  stroke: #333333 !important;
+}
+
+.dark .recharts-xAxis .recharts-cartesian-axis-tick-value,
+.dark .recharts-yAxis .recharts-cartesian-axis-tick-value {
+  fill: #9e9e9e !important;
+}
+
+/* Ant Design RangePicker dark mode fix */
+.dark .ant-picker,
+.dark .ant-picker-input > input {
+  background-color: #374151 !important;
+  color: #e5e5e5 !important;
+  border-color: #4B5563 !important;
+}
+.dark .ant-picker-range-separator {
+  color: #e5e5e5 !important;
+}
+.dark .ant-picker-dropdown {
+  background-color: #1e1e1e !important;
+  color: #e5e5e5 !important;
+}
+.dark .ant-picker-cell-in-view {
+  color: #e5e5e5 !important;
+}
+.dark .ant-picker-cell-selected .ant-picker-cell-inner {
+  background: #2563eb !important;
+  color: #fff !important;
+}
